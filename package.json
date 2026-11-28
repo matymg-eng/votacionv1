@@ -1,0 +1,14 @@
+{
+  "name": "plataforma-votacion",
+  "version": "1.0.0",
+  "description": "Plataforma de votación en tiempo real con usuarios, preguntas y resultados",
+  "main": "server.js",
+  "private": true,
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=18"
+  },
+  "license": "UNLICENSED"
+}
