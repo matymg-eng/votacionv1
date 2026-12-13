@@ -1,7 +1,7 @@
 {
-  "name": "plataforma-votacion",
+  "name": "congreso-fec",
   "version": "1.0.0",
-  "description": "Plataforma de votación en tiempo real con usuarios, preguntas y resultados",
+  "description": "Congreso FEC: plataforma de votación en tiempo real",
   "main": "server.js",
   "private": true,
   "scripts": {

@@ -1,4 +1,4 @@
-# Plataforma de votación
+# Congreso FEC · Plataforma de votación
 
 Sistema de votación en tiempo real para unos 150 dispositivos (o más), cada uno con su propio usuario y contraseña.
 

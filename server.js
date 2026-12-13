@@ -1,6 +1,6 @@
 'use strict';
 /*
- * Plataforma de votación
+ * Congreso FEC - Plataforma de votación
  * Servidor Node.js sin dependencias externas.
  *
  * Variables de entorno (opcionales):
@@ -807,7 +807,7 @@ process.on('SIGINT', shutdown);
 
 server.keepAliveTimeout = 65000;
 server.listen(PORT, () => {
-  console.log(`Plataforma de votación lista en el puerto ${PORT}`);
+  console.log(`Congreso FEC (plataforma de votación) lista en el puerto ${PORT}`);
   console.log(`Datos guardados en ${DATA_FILE}`);
   if (db.users.length === 0) console.log('Abre la página para crear la cuenta de administrador.');
 });
